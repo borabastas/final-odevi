@@ -1,0 +1,124 @@
+{
+  "modul": "hasar",
+  "baslik": "Bina Hasar Seviyesi Tahmini",
+  "gorev": "siniflandirma",
+  "hedef": "hasar_seviyesi",
+  "birim": "",
+  "olcut": "accuracy",
+  "girdiler": [
+    {
+      "ad": "yapi_turu",
+      "tip": "kategori",
+      "secenekler": [
+        "Ahşap",
+        "Betonarme",
+        "Yığma",
+        "Çelik"
+      ],
+      "varsayilan": "Betonarme"
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 1.0,
+      "max": 12.0,
+      "medyan": 3.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 1970.0,
+      "max": 2022.0,
+      "medyan": 2003.5
+    },
+    {
+      "ad": "deprem_bolgesi",
+      "tip": "kategori",
+      "secenekler": [
+        "1. Derece",
+        "2. Derece",
+        "3. Derece"
+      ],
+      "varsayilan": "2. Derece"
+    },
+    {
+      "ad": "pga_g",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.045,
+      "max": 0.8,
+      "medyan": 0.1835
+    },
+    {
+      "ad": "catl_yogunluk",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.02,
+      "max": 0.99,
+      "medyan": 0.3955
+    },
+    {
+      "ad": "deformasyon_yuzde",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.08,
+      "max": 8.0,
+      "medyan": 0.89
+    },
+    {
+      "ad": "doseme_hasari",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 0.0,
+      "max": 1.0,
+      "medyan": 0.0
+    },
+    {
+      "ad": "kolon_hasari",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 0.0,
+      "max": 1.0,
+      "medyan": 0.0
+    }
+  ],
+  "siniflar": {
+    "0": "Hasarsız",
+    "1": "Hafif",
+    "2": "Orta",
+    "3": "Ağır",
+    "4": "Yıkık"
+  },
+  "cv": {
+    "accuracy": 0.875,
+    "bir_sinif_dogrulugu": 1.0
+  },
+  "taban": {
+    "accuracy": 0.3725,
+    "bir_sinif_dogrulugu": 0.5875
+  },
+  "algoritma": "Extra Trees",
+  "parametreler": {
+    "model": "extra",
+    "n_estimators": 400,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "max_features": 1.0,
+    "random_state": 42
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model, egitim verisindeki yapi turleri ve deprem kosullari disinda hatali siniflandirma yapabilir.",
+    "Catlak yogunlugu ve deformasyon olcumlerindeki hatalar, tahmin edilen hasar seviyesini degistirebilir.",
+    "Malzeme dayanimi, donati detaylari, zemin etkileri ve gizli yapisal hasarlar dogrudan degerlendirilmemektedir.",
+    "Model, resmi hasar tespiti ve uzman insaat muhendisi incelemesinin yerine kullanilmamalidir."
+  ],
+  "veri_ozeti": "93a484742951922f082e6aa16a6bc6983840250d566fc3fe8275df66b45f6f21",
+  "paket_no": 2022232014,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
+}
