@@ -156,8 +156,8 @@ def model_olustur(ayarlar):
     if log_hedef:
         regresor = TransformedTargetRegressor(
             regressor=regresor,
-            func=np.log1p,
-            inverse_func=np.expm1
+            func=np.log,
+            inverse_func=np.exp
         )
 
     return Pipeline([
