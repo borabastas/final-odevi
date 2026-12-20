@@ -1,0 +1,94 @@
+{
+  "modul": "maliyet",
+  "baslik": "İnşaat Maliyet Tahmini",
+  "gorev": "regresyon",
+  "hedef": "toplam_maliyet_TL",
+  "birim": "TL",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 308.0,
+      "max": 3495.0,
+      "medyan": 1947.5
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 9.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2019.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "A"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "Antalya"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 12813969.359486513,
+    "rmse": 18613389.320369467,
+    "r2": 0.9280051813961344
+  },
+  "taban": {
+    "mae": 55441172.453125,
+    "rmse": 69607727.29193272,
+    "r2": -0.006851051030079436
+  },
+  "algoritma": "Gradient Boosting + log hedef",
+  "parametreler": {
+    "model": "gb",
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "subsample": 0.9,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "log_hedef": true
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model, egitim verisindeki alan ve kat sayisi araliklarinin disinda hatali maliyet tahminleri uretebilir.",
+    "Ani enflasyon, malzeme fiyatlarindaki degisimler ve iscilik maliyetleri tahminlerin gercek maliyetten sapmasina neden olabilir.",
+    "Model, ayrintili metraj ve kesif hesaplarinin yerine kullanilmamalidir."
+  ],
+  "veri_ozeti": "3317514a690ba7b6ac369ef773e8c728d720f9f0dba2c4c34bd6676b0f2e3f27",
+  "paket_no": 2022232014,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
+}
