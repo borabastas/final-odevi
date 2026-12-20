@@ -1,0 +1,95 @@
+{
+  "modul": "zemin",
+  "baslik": "Sıvılaşma Riski Tahmini",
+  "gorev": "siniflandirma",
+  "hedef": "sivilasma",
+  "birim": "",
+  "olcut": "accuracy",
+  "girdiler": [
+    {
+      "ad": "PGA_g",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.4,
+      "medyan": 0.4
+    },
+    {
+      "ad": "derinlik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 1.5,
+      "max": 15.0,
+      "medyan": 7.5
+    },
+    {
+      "ad": "gwt_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 1.0,
+      "max": 3.0,
+      "medyan": 2.0
+    },
+    {
+      "ad": "N1_60",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 1.9,
+      "max": 103.5,
+      "medyan": 24.8
+    },
+    {
+      "ad": "ince_dane_yuzde",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 0.0,
+      "max": 38.0,
+      "medyan": 11.0
+    },
+    {
+      "ad": "sigma_v_eff_kPa",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 21.4,
+      "max": 172.6,
+      "medyan": 89.25
+    }
+  ],
+  "siniflar": {
+    "0": "Sıvılaşma beklenmiyor",
+    "1": "Sıvılaşma riski var"
+  },
+  "cv": {
+    "accuracy": 0.8941605839416058,
+    "recall_pozitif": 0.9076923076923077,
+    "precision_pozitif": 0.8740740740740741
+  },
+  "taban": {
+    "accuracy": 0.4708029197080292,
+    "recall_pozitif": 0.15384615384615385,
+    "precision_pozitif": 0.36363636363636365
+  },
+  "algoritma": "Lojistik regresyon dengeli",
+  "parametreler": {
+    "on_isleme": "StandardScaler",
+    "cv": "GroupKFold(5)",
+    "gruplama": "sondaj_no",
+    "secim": "Accuracy ve recall dengesi",
+    "C": 10.0,
+    "class_weight": "balanced",
+    "max_iter": 2000
+  },
+  "n_egitim": 274,
+  "sinirlar": [
+    "Model sinirli sayida egitim verisiyle egitildigi icin farkli zemin kosullarinda hatali tahmin yapabilir.",
+    "Egitim verisinin disinda kalan deprem ivmesi ve zemin ozelliklerinde tahmin guvenilirligi azalabilir.",
+    "Deprem buyuklugu ve yukleme suresi gibi modele verilmeyen degiskenler sonucu etkileyebilir.",
+    "Bu model gercek geoteknik tasarimlarda ve muhendislik kararlarinda tek basina kullanilmamalidir."
+  ],
+  "veri_ozeti": "f4915608a36c04c79d5c311eab66c80ab24e325f4565fceeb6949ac3ebee15df",
+  "paket_no": 2022232014,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
+}
