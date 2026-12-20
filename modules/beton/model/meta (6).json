@@ -1,0 +1,107 @@
+{
+  "modul": "beton",
+  "baslik": "Beton Dayanımı Tahmini",
+  "gorev": "regresyon",
+  "hedef": "dayanim_MPa",
+  "birim": "MPa",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "cimento_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 120.3,
+      "max": 535.7,
+      "medyan": 289.85
+    },
+    {
+      "ad": "curuf_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 298.9,
+      "medyan": 74.4
+    },
+    {
+      "ad": "kul_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 199.9,
+      "medyan": 24.15
+    },
+    {
+      "ad": "su_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 125.3,
+      "max": 224.7,
+      "medyan": 173.2
+    },
+    {
+      "ad": "superakiskan_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 19.8,
+      "medyan": 7.335
+    },
+    {
+      "ad": "iri_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 825.8,
+      "max": 1382.2,
+      "medyan": 1070.15
+    },
+    {
+      "ad": "ince_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 466.0,
+      "max": 897.8,
+      "medyan": 638.55
+    },
+    {
+      "ad": "yas_gun",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 3.0,
+      "max": 365.0,
+      "medyan": 28.0
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 3.806095126549097,
+    "rmse": 4.860910386968845,
+    "r2": 0.9157237489816614
+  },
+  "taban": {
+    "mae": 13.899323749999999,
+    "rmse": 16.786581040186533,
+    "r2": -0.005065768021700112
+  },
+  "algoritma": "Gradient Boosting",
+  "parametreler": {
+    "model": "gb",
+    "n_estimators": 500,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "subsample": 0.9,
+    "min_samples_leaf": 2,
+    "random_state": 42
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model, egitim verisindeki karisim oranlari ve beton yasi araliklari disinda guvenilir tahmin uretemeyebilir.",
+    "Kur kosullari, ortam sicakligi, agrega kalitesi ve cimento tipi gibi etkenler dogrudan girdi olarak kullanilmamistir.",
+    "Model, laboratuvar basinc dayanimi deneylerinin ve muhendislik kalite kontrollerinin yerine kullanilmamalidir."
+  ],
+  "veri_ozeti": "25c65b7889eba928d66e4d31eb8cfb76d79b311eedfa3990adb09aae1aed5de3",
+  "paket_no": 2022232014,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
+}
