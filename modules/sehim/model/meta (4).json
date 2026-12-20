@@ -1,0 +1,101 @@
+{
+  "modul": "sehim",
+  "baslik": "Kiriş Sehim Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sehim_mm",
+  "birim": "mm",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "malzeme",
+      "tip": "kategori",
+      "secenekler": [
+        "Ahşap",
+        "Beton",
+        "Çelik"
+      ],
+      "varsayilan": "Beton"
+    },
+    {
+      "ad": "kesit_tipi",
+      "tip": "kategori",
+      "secenekler": [
+        "Dikdörtgen",
+        "HEA",
+        "IPE",
+        "T-Kesit"
+      ],
+      "varsayilan": "Dikdörtgen"
+    },
+    {
+      "ad": "aciklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 2.1,
+      "max": 12.0,
+      "medyan": 7.55
+    },
+    {
+      "ad": "yayili_yuk_kNm",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 5.2,
+      "max": 78.9,
+      "medyan": 39.2
+    },
+    {
+      "ad": "noktasal_yuk_kN",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 149.0,
+      "medyan": 52.25
+    },
+    {
+      "ad": "kesit_genislik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.1,
+      "max": 0.4,
+      "medyan": 0.25
+    },
+    {
+      "ad": "kesit_yukseklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.8,
+      "medyan": 0.55
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 4.284137385894563,
+    "rmse": 6.959439488101429,
+    "r2": 0.9394517264627921
+  },
+  "taban": {
+    "mae": 20.450478375000003,
+    "rmse": 28.34919996583478,
+    "r2": -0.004696415533865572
+  },
+  "algoritma": "Logaritmik Ridge regresyon",
+  "parametreler": {
+    "model": "ridge",
+    "alpha": 0.1,
+    "log_girdi": true,
+    "log_hedef": true
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model, egitim verisindeki aciklik, kesit ve yuk araliklarinin disinda guvenilir tahmin uretemeyebilir.",
+    "Mesnet kosullari, gercek elastisite modulu, catlama ve uzun sureli deformasyonlar dogrudan girdi olarak kullanilmamistir.",
+    "Model, kesin mukavemet hesaplarinin ve yapisal guvenlik kontrollerinin yerine kullanilmamalidir."
+  ],
+  "veri_ozeti": "aec86a3c7a62d05729162e3dd83072b6fa4fd6522bf2302d4a75dd536a5c3128",
+  "paket_no": 2022232014,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
+}
