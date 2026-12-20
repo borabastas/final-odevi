@@ -1,0 +1,89 @@
+{
+  "modul": "sure",
+  "baslik": "Yapım Süresi Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sure_ay",
+  "birim": "ay",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 305.0,
+      "max": 3499.0,
+      "medyan": 1868.0
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 8.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2019.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "B"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "Antalya"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 2.0381482136497944,
+    "rmse": 2.6233761471151382,
+    "r2": 0.8450744156703643
+  },
+  "taban": {
+    "mae": 5.513714062500001,
+    "rmse": 6.6780841540632,
+    "r2": -0.003935443405501449
+  },
+  "algoritma": "Ridge regresyon",
+  "parametreler": {
+    "model": "ridge",
+    "alpha": 1.0,
+    "log_hedef": false
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model, egitim verisindeki alan ve kat sayisi araliklarinin disinda guvenilir sure tahminleri uretemeyebilir.",
+    "Olumsuz hava kosullari, malzeme tedarikindeki gecikmeler ve is gucu yetersizligi model tarafindan dogrudan dikkate alinmaz.",
+    "Model, ayrintili is programi ve kritik yol analizinin yerine kullanilmamalidir."
+  ],
+  "veri_ozeti": "019d57fec247822504ab1539278b0b386868117762532ef8d286e632f264a0dd",
+  "paket_no": 2022232014,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
+}
