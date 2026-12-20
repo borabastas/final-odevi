@@ -113,8 +113,8 @@
   ],
   "siniflar": null,
   "cv": {
-    "mae": 13.4388923373702,
-    "rmse": 17.44057292913574,
+    "mae": 13.43889233737021,
+    "rmse": 17.440572929135758,
     "r2": 0.979861624490035
   },
   "taban": {
@@ -125,26 +125,21 @@
   "algoritma": "Lineer + log hedef",
   "parametreler": {
     "on_isleme": "OneHotEncoder + StandardScaler",
-    "hedef_donusumu": "log",
-    "cv": "KFold(5, shuffle, random_state=42)",
-    "rastgele_orman": {
-      "n_estimators": 200,
-      "max_depth": null,
-      "min_samples_leaf": 1,
-      "max_features": 1.0
-    },
-    "lineer_log_hedef": true
+    "cv": "KFold(5, shuffle=True, random_state=42)",
+    "model": "LinearRegression",
+    "hedef_donusumu": "log"
   },
   "n_egitim": 160,
   "sinirlar": [
-    "Eğitim verisi yalnızca 160 yapay bina içerir; gerçek binalarda hata büyük olabilir.",
-    "Eğitim aralığının dışındaki değerlerde (örn. çok kalın yalıtım, çok yüksek kat sayısı) tahmin güvenilmezdir.",
-    "Yalnızca tabloda yer alan özellikleri görür; kullanıcı davranışı ve bakım durumu gibi etkiler modelde yoktur."
+    "Model yalnızca 160 yapay bina verisiyle eğitildiği için gerçek binalarda farklı sonuçlar verebilir.",
+    "Eğitim verisinin dışında kalan bina özelliklerinde tahminlerin güvenilirliği azalabilir.",
+    "Kullanıcı davranışları, bakım durumu ve gerçek işletme koşulları model tarafından değerlendirilmez.",
+    "Bu model gerçek mühendislik kararlarında tek başına kullanılmamalıdır."
   ],
   "veri_ozeti": "3e12b9fdf64f0342d4fd576ed25b86433ec88c1bd5e63a62236f6106aa0e7d6e",
-  "paket_no": null,
+  "paket_no": 2022232014,
   "sklearn_versiyonu": "1.6.1",
   "pandas_versiyonu": "2.2.3",
-  "python_versiyonu": "3.12.3",
-  "tarih": "2026-11-30"
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-20"
 }
